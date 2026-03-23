@@ -1,0 +1,62 @@
+name: vishnu_portfolio
+description: A professional portfolio Flutter app for Vishnu Mate — Flutter Developer.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management (MVVM ViewModel)
+  provider: ^6.1.1
+
+  # Routing
+  go_router: ^13.2.0
+
+  # UI & Animations
+  animate_do: ^3.3.4
+  flutter_animate: ^4.5.0
+  visibility_detector: ^0.4.0+2
+
+  # Scroll utilities
+  scrollable_positioned_list: ^0.3.8
+
+  # URL Launcher (for GitHub, LinkedIn, email, etc.)
+  url_launcher: ^6.2.5
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Icons
+  font_awesome_flutter: ^10.7.0
+
+  # Image caching
+  cached_network_image: ^3.3.1
+
+  # Responsive design
+  flutter_responsive_framework: ^0.0.2
+  
+
+  # Lottie animations (optional particle-like bg)
+  lottie: ^3.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
