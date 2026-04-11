@@ -103,7 +103,7 @@ class PortfolioRepository {
               'support. Features include sentiment analysis, mood tracking, and beautiful data '
               'visualizations. Built with Clean Architecture and BLoC pattern.',
           imageUrl:
-              'https://images.unsplash.com/photo-1654542645844-590f5b8c146a?w=800&q=80',
+              'https://vishnumate.com/files/images/project1.jpg?w=800&q=80',
           tech: ['Flutter', 'BLoC', 'Clean Architecture', 'Firebase', 'ML Kit', 'i18n'],
           architecture: 'Clean Architecture + BLoC',
           githubUrl: 'https://github.com',
@@ -122,7 +122,7 @@ class PortfolioRepository {
               'Helps users plan long-term goals by working backwards from their target date. '
               'Features include milestone tracking, progress analytics, and motivational insights.',
           imageUrl:
-              'https://images.unsplash.com/photo-1543286386-713bdd548da4?w=800&q=80',
+              'https://vishnumate.com/files/images/project2.jpg?w=800&q=80',
           tech: [
             'Flutter',
             'BLoC',

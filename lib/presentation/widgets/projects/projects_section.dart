@@ -2,7 +2,6 @@
 //
 // Featured projects with image, tech chips, highlights and links.
 
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
@@ -128,17 +127,12 @@ class _ProjectImage extends StatelessWidget {
           child: Stack(
             children: [
               // Project image
-              CachedNetworkImage(
-                imageUrl: project.imageUrl,
+              Image.network(
+                project.imageUrl,
                 height: 320,
                 width: double.infinity,
                 fit: BoxFit.cover,
-                placeholder: (_, __) => Container(
-                  height: 320,
-                  color: Theme.of(context).colorScheme.surfaceVariant,
-                  child: const Center(child: CircularProgressIndicator()),
-                ),
-                errorWidget: (_, __, ___) => Container(
+                errorBuilder: (_, __, ___) => Container(
                   height: 320,
                   color: Theme.of(context).colorScheme.surfaceVariant,
                   child: Icon(Icons.image_not_supported_rounded,
@@ -163,10 +157,10 @@ class _ProjectImage extends StatelessWidget {
               ),
 
               // Hover overlay with GitHub + Live buttons
-              AnimatedOpacity(
-                duration: const Duration(milliseconds: 300),
-                opacity: hovered ? 1.0 : 0.0,
-                child: Positioned.fill(
+              Positioned.fill(
+                child: AnimatedOpacity(
+                  duration: const Duration(milliseconds: 300),
+                  opacity: hovered ? 1.0 : 0.0,
                   child: Container(
                     color: AppTheme.primary.withOpacity(0.9),
                     child: Row(
